@@ -10,8 +10,6 @@ On top of standard Amnesia: The Dark Descent script functions, we implement a nu
 > [!note]
 > Script functions are currently not defined well and will very likely change in future versions
 
-You can use the following Streamnesia functions in your payload scripts.
-
 - `void SetMessageExact(string &in message, float afTime)`
 
 ```cpp
