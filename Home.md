@@ -4,6 +4,7 @@ Welcome to the amnesia-tdd-tcp wiki!
 
 _Here you can quickly go to the pages most relevant to you!_
 
+- [Setting up the development environment](dev-env-setup)
 - [What is Amnesia TDD TCP and how does it work?](About-Amnesia-TDD-TCP)
 - [Custom Protocol Specification](Custom-Protocol)
 - [New and Modified Script Functions](Script-Functions)
