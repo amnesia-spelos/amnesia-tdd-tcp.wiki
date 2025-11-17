@@ -1,6 +1,6 @@
 ## Side-Apps
 
-Side-apps are a feature introduced in amnesia-tdd-tcp `v.0.0.2` allowing users and developers to provide a relative path to an executable that is supposed to be running along with the game, while defining basic behavior in case of the application exiting while the game is still running.
+Side-apps are a feature introduced in amnesia-tdd-tcp `v.0.1.0` allowing users and developers to provide a relative path to an executable that is supposed to be running along with the game, while defining basic behavior in case of the application exiting while the game is still running.
 
 ### Definition file
 
