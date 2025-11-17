@@ -11,4 +11,4 @@ _Here you can quickly go to the pages most relevant to you!_
 
 - [Custom Protocol Specification](Custom-Protocol)
 - [New and Modified Script Functions](Script-Functions)
-- [About Side-Apps](Side-Apps)
+- [Side-Apps](Side-Apps)
