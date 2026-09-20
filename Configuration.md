@@ -1,1 +1,0 @@
-This section contains information related to configuring the original Amnesia: The Dark Descent game, as well as amnesia-tdd-tcp.
